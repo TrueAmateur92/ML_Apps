@@ -1,0 +1,6 @@
+This was supposed to be a diabetes classification app using the load_diabetes dataset from sklearn
+but midway through writing the code for the model i realised that dataset is built for regression analysis an may not be best
+suited. I will find another dataset to use and build a diabetes detection app using a classifier.
+
+This application uses a Random Forest Classifier on the load_iris dataset. It can detect the species of Iris flower from the 
+user's input for features.
